@@ -1,0 +1,183 @@
+body {
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    width: 95%;
+    height: 70px;
+    background-color: rgb(238, 75, 75);
+    border-radius: 35px;
+    margin: 15px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 30px;
+    position: relative;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    flex: 1;
+    text-align: center;
+}
+
+.nav-links {
+    position: absolute;
+    right: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Main content */
+.content-box {
+    width: 80%;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.content-box h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: rgb(238, 75, 75);
+}
+
+/* Library cards */
+.library-card {
+    margin-bottom: 20px;
+    padding: 20px;
+    border-left: 6px solid rgb(238, 75, 75);
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+.library-card h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.library-card p {
+    color: #444;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: thistle;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+footer a {
+    color: rgb(238, 75, 75);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #dbd9d5;
+}
+
+/* Sentiment analysis form */
+.sentiment-form {
+    max-width: 700px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.sentiment-form label {
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: bold;
+}
+
+.sentiment-form textarea {
+    min-height: 150px;
+    padding: 14px;
+    font-size: 15px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    resize: vertical;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.sentiment-form textarea:focus {
+    border-color: rgb(238, 75, 75);
+    box-shadow: 0 0 0 4px rgba(238,75,75,0.15);
+}
+
+/* Analyze button */
+.btn-analyze {
+    margin-top: 16px;
+    padding: 14px;
+    border-radius: 14px;
+    border: none;
+    background-color: rgb(238, 75, 75);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.08s;
+}
+
+.btn-analyze:hover {
+    background-color: #e04f4f;
+    transform: translateY(-1px);
+}
+
+.btn-analyze:active {
+    transform: translateY(0);
+}
+
+/* Result box */
+.result-box {
+    margin-top: 30px;
+    padding: 20px;
+    border-left: 6px solid rgb(238, 75, 75);
+    background-color: #f9f9f9;
+    border-radius: 12px;
+}
+
+.result-box h3 {
+    margin-top: 0;
+    color: rgb(238, 75, 75);
+}
+
+.result-box p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.watermark {
+    position: middle;
+    text-align: center;
+    font-size: 75px;
+    color: rgba(0, 0, 0, 0.2);
+    pointer-events: none;
+}

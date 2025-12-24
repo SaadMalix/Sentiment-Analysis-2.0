@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project Details</title>
+    <link rel="stylesheet" href="static/styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">
+            Sentiment Analysis System
+        </div>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/libraries">Libraries Used</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content-box">
+        <h2>Project Working</h2>
+
+        <div class="library-card">
+            <h3>1. User Input</h3>
+            <p>
+                The user enters a sentence or paragraph into the text box provided
+                on the home page. This input can include informal language, repeated
+                characters, or emotional expressions.
+            </p>
+        </div>
+
+        <div class="library-card">
+            <h3>2. Text Preprocessing</h3>
+            <p>
+                Before analysis, the input text is cleaned using text preprocessing
+                techniques. URLs, emojis, numbers, and unnecessary symbols are removed,
+                and the text is converted to lowercase to maintain consistency.
+            </p>
+        </div>
+
+        <div class="library-card">
+            <h3>3. Normalization of Elongated Words</h3>
+            <p>
+                Informal elongated words such as <b>maaddd</b> or <b>soooo</b> are
+                normalized using regular expressions. This step improves sentiment
+                accuracy by converting them into meaningful words such as
+                <b>mad</b> and <b>soo</b>.
+            </p>
+        </div>
+
+        <div class="library-card">
+            <h3>4. Sentiment Analysis</h3>
+            <p>
+                The cleaned and normalized text is passed to the
+                <b>SentimentIntensityAnalyzer (VADER)</b>, which calculates sentiment
+                scores for positive, negative, neutral, and compound polarity.
+            </p>
+        </div>
+
+        <div class="library-card">
+            <h3>5. Sentiment Classification</h3>
+            <p>
+                Based on the compound polarity score, the system classifies the text as:
+                <ul>
+                    <li><b>Positive</b> (score &gt; 0.05)</li>
+                    <li><b>Negative</b> (score &lt; -0.05)</li>
+                    <li><b>Neutral</b> (between -0.05 and 0.05)</li>
+                </ul>
+            </p>
+        </div>
+
+        <div class="library-card">
+            <h3>6. Result Display</h3>
+            <p>
+                The final sentiment result and polarity score are displayed on the
+                home page dynamically. This allows users to instantly understand the
+                emotional tone of the entered text.
+            </p>
+        </div>
+
+        <div class="library-card">
+            <h3>7. Web Application Flow</h3>
+            <p>
+                Flask handles the routing between pages, processes user requests,
+                and connects the frontend with backend sentiment analysis logic.
+                The entire workflow operates within a user-friendly web interface.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Author: Saad<br>
+        <a href="mailto:saad@mail.com" class="footer-email">saad@mail.com</a></p>
+        <p>&copy; 2025 Sentiment Analysis Webapp</p>
+    </footer>
+
+</body>
+</html>

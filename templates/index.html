@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Analysis</title>
+    <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            Sentiment Analysis System
+        </div>
+        <div class="nav-links">
+            <a href="/libraries">Libraries Used</a>
+            <a href="/detail">Project Details</a>
+        </div>
+    </div>
+    <div class="content-box">
+        <h2>Analyze Sentiment</h2>
+        <form method="POST" class="sentiment-form">
+            <label for="text">Enter your text below:</label>
+            <textarea 
+                id="text"
+                name="text"
+                placeholder="Type your sentence or review here..."
+                required></textarea>
+            <button type="submit" class="btn-analyze">
+                Analyze Sentiment
+            </button>
+        </form>
+        {% if sentiment %}
+        <div class="result-box">
+            <h3>Analysis Result</h3>
+            <p><b>Cleaned Text:</b> {{ cleaned_text }}</p>
+            <p><b>Sentiment:</b> {{ sentiment }}</p>
+            <p><b>Polarity Score:</b> {{ polarity }}</p>
+        </div>
+        {% endif %}
+
+    </div>
+
+    <div class="watermark">
+        Sentiment Analysis Webapp
+    </div>
+
+    <footer>
+        <p>Author: SaadMalix<br>
+        <a href="mailto:saad@mail.com" class="footer-email">Gihub.com/saadmalix</a></p>
+        <p>&copy; 2025 Sentiment Analysis Webapp</p>
+    </footer>
+
+</body>
+</html>

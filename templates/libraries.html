@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Libraries Used</title>
+    <link rel="stylesheet" href="static/styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">
+            Sentiment Analysis System
+        </div>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/detail">Project Details</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content-box">
+        <h2>Libraries Used</h2>
+
+        <div class="library-card">
+            <h3>Flask</h3>
+            <p>
+                Flask is a lightweight Python web framework used to build the backend
+                of this application. It handles routing, page navigation, and user
+                requests, allowing the sentiment analysis system to run as a dynamic
+                web application.
+            </p>
+        </div>
+
+        <div class="library-card">
+            <h3>NLTK (Natural Language Toolkit)</h3>
+            <p>
+                NLTK is a powerful Python library for Natural Language Processing.
+                In this project, it is used to analyze textual data and apply
+                sentiment analysis techniques.
+            </p>
+        </div>
+
+        <div class="library-card">
+            <h3>SentimentIntensityAnalyzer (VADER)</h3>
+            <p>
+                VADER is a lexicon-based sentiment analysis tool provided by NLTK.
+                It calculates sentiment scores and classifies text as Positive,
+                Negative, or Neutral based on emotional intensity.
+            </p>
+        </div>
+
+        <div class="library-card">
+            <h3>clean-text</h3>
+            <p>
+                The clean-text library is used to preprocess input text by removing
+                unwanted elements such as URLs, emojis, numbers, and by converting
+                text to lowercase. This improves sentiment analysis accuracy.
+            </p>
+        </div>
+
+        <div class="library-card">
+            <h3>Regular Expressions (re)</h3>
+            <p>
+                Python’s re module is used for text normalization. It helps reduce
+                elongated words such as <b>maaddd → mad</b>, making informal user
+                input suitable for analysis.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Author: Saad<br>
+        <a href="mailto:saad@mail.com" class="footer-email">saad@mail.com</a></p>
+        <p>&copy; 2025 Sentiment Analysis Webapp</p>
+    </footer>
+
+</body>
+</html>
